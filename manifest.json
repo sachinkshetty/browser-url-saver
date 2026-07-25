@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Browser URL Saver",
+  "description": "Save all open browser tab URLs as timestamped local sessions and export them to text files.",
+  "version": "1.0.0",
+  "permissions": [
+    "tabs",
+    "storage",
+    "downloads",
+    "bookmarks"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Save open URLs",
+    "default_popup": "popup.html"
+  }
+}
